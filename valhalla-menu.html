@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Valhalla Sling — Main Menu</title>
+    <link rel="stylesheet" href="valhalla.css">
+</head>
+<body>
+    <div class="menu-shell">
+        <div class="menu-header">
+            <div class="badge">NORSE SIEGE</div>
+            <h1>VALHALLA SLING</h1>
+            <p>Pull, aim, and crush the Frost Troll fortresses</p>
+        </div>
+
+        <div class="profile-card">
+            <div>
+                <label for="viking-name">WARRIOR NAME</label>
+                <input type="text" id="viking-name" maxlength="14" value="Ragnar">
+            </div>
+            <div class="best-box">
+                <span>BEST SCORE</span>
+                <strong id="best-score-val">0</strong>
+            </div>
+        </div>
+
+        <div class="menu-buttons">
+            <a href="valhalla.html?level=0" class="cta-btn">⚔️ PLAY RAID</a>
+            <a href="valhalla-levels.html" class="nav-btn">🗺️ SELECT LEVEL</a>
+            <a href="valhalla-howto.html" class="nav-btn">📜 HOW TO PLAY</a>
+        </div>
+
+        <div class="menu-footer">
+            Progress saves automatically on this device
+        </div>
+    </div>
+
+    <script>
+        const KEY = 'valhalla_sling_save_v1';
+        const nameInput = document.getElementById('viking-name');
+        const bestVal = document.getElementById('best-score-val');
+
+        let data = { name: 'Ragnar', bestScore: 0 };
+        try {
+            const raw = localStorage.getItem(KEY);
+            if (raw) data = { ...data, ...JSON.parse(raw) };
+        } catch (e) {}
+
+        nameInput.value = data.name;
+        bestVal.textContent = data.bestScore;
+
+        nameInput.addEventListener('input', () => {
+            data.name = nameInput.value.trim() || 'Ragnar';
+            localStorage.setItem(KEY, JSON.stringify(data));
+        });
+    </script>
+</body>
+</html>

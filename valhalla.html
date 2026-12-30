@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Valhalla Sling: Viking Siege</title>
+    <link rel="stylesheet" href="valhalla.css">
+</head>
+<body>
+    <div id="viking-app">
+        <header id="hud">
+            <div class="hud-group">
+                <a href="valhalla-menu.html" class="pill">← MENU</a>
+                <div class="pill">LVL <span id="lvl-val">1</span></div>
+                <div class="pill">SCORE <span id="score-val">0</span></div>
+            </div>
+            <div class="hud-group">
+                <div class="pill ammo-pill" id="ammo-val">🪨 ×4</div>
+                <button id="restart-btn" class="icon-btn" aria-label="Restart level">↻</button>
+            </div>
+        </header>
+
+        <canvas id="slingCanvas" width="900" height="500"></canvas>
+
+        <div id="overlay" class="overlay hidden">
+            <div class="card">
+                <div class="badge">RAID COMPLETE</div>
+                <h1 id="overlay-title">VICTORY!</h1>
+                <p id="overlay-sub"></p>
+                <div class="btn-row">
+                    <button id="primary-btn" class="cta-btn">REPLAY</button>
+                    <button id="next-btn" class="cta-btn hidden">NEXT RAID</button>
+                    <a href="valhalla-menu.html" class="nav-btn">MAIN MENU</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="valhalla.js"></script>
+</body>
+</html>

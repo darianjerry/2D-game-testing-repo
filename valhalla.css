@@ -1,0 +1,342 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    user-select: none;
+    -webkit-tap-highlight-color: transparent;
+}
+
+html, body {
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle at top, #1c2541 0%, #0b132b 100%);
+    color: #fdf0d5;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    overscroll-behavior: none;
+}
+
+.menu-shell {
+    width: 100vw;
+    max-width: 520px;
+    height: 100dvh;
+    max-height: 760px;
+    background: linear-gradient(170deg, rgba(27, 38, 59, 0.96), rgba(11, 19, 43, 0.98));
+    border: 3px solid #e0a458;
+    border-radius: 18px;
+    padding: 22px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 12px 45px rgba(0, 0, 0, 0.7);
+    overflow-y: auto;
+}
+
+.menu-header {
+    text-align: center;
+}
+
+.badge {
+    display: inline-block;
+    background: #c1121f;
+    color: #fdf0d5;
+    font-size: 0.72rem;
+    font-weight: 900;
+    letter-spacing: 2px;
+    padding: 4px 12px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.menu-header h1 {
+    font-size: 2.1rem;
+    color: #ffb703;
+    letter-spacing: 2px;
+    text-shadow: 0 2px 12px rgba(255, 183, 3, 0.35);
+}
+
+.menu-header p {
+    color: #8ecae6;
+    font-size: 0.88rem;
+    margin-top: 6px;
+}
+
+.profile-card {
+    background: rgba(13, 27, 42, 0.8);
+    border: 2px solid #3a506b;
+    border-radius: 12px;
+    padding: 12px 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin: 14px 0;
+}
+
+.profile-card label {
+    font-size: 0.72rem;
+    font-weight: 800;
+    color: #8ecae6;
+    display: block;
+    margin-bottom: 4px;
+}
+
+.profile-card input {
+    background: #1b263b;
+    border: 2px solid #e0a458;
+    color: #fff;
+    padding: 6px 10px;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 0.9rem;
+    width: 160px;
+    outline: none;
+}
+
+.best-box {
+    text-align: right;
+}
+
+.best-box span {
+    display: block;
+    font-size: 0.68rem;
+    color: #e0a458;
+    font-weight: 800;
+}
+
+.best-box strong {
+    font-size: 1.25rem;
+    color: #72efdd;
+}
+
+.menu-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin: 12px 0;
+}
+
+.cta-btn, .nav-btn {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    padding: 14px 20px;
+    border-radius: 12px;
+    font-weight: 900;
+    font-size: 1rem;
+    letter-spacing: 1px;
+    cursor: pointer;
+    border: none;
+    transition: transform 0.12s;
+}
+
+.cta-btn:active, .nav-btn:active {
+    transform: scale(0.97);
+}
+
+.cta-btn {
+    background: linear-gradient(135deg, #ffb703, #fb8500);
+    color: #0d1b2a;
+    box-shadow: 0 4px 18px rgba(251, 133, 0, 0.35);
+}
+
+.nav-btn {
+    background: #1b263b;
+    color: #fdf0d5;
+    border: 2px solid #e0a458;
+}
+
+.level-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin: 14px 0;
+}
+
+.level-card {
+    background: rgba(13, 27, 42, 0.85);
+    border: 2px solid #e0a458;
+    border-radius: 12px;
+    padding: 14px 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-decoration: none;
+    color: #fdf0d5;
+}
+
+.level-card h3 {
+    color: #ffb703;
+    font-size: 1.05rem;
+}
+
+.level-card span {
+    font-size: 0.78rem;
+    color: #8ecae6;
+}
+
+.guide-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 14px 0;
+}
+
+.guide-item {
+    background: rgba(13, 27, 42, 0.8);
+    border-left: 4px solid #ffb703;
+    border-radius: 8px;
+    padding: 12px 14px;
+    font-size: 0.88rem;
+    line-height: 1.4;
+}
+
+.guide-item strong {
+    color: #72efdd;
+    display: block;
+    margin-bottom: 2px;
+}
+
+.menu-footer {
+    text-align: center;
+    font-size: 0.74rem;
+    color: #8ecae6;
+    opacity: 0.85;
+}
+
+/* GAME PAGE STYLES */
+#viking-app {
+    position: relative;
+    width: 100vw;
+    max-width: 900px;
+    height: 100dvh;
+    max-height: 500px;
+    background: #1b263b;
+    border: 3px solid #e0a458;
+    border-radius: 14px;
+    overflow: hidden;
+    touch-action: none;
+    box-shadow: 0 12px 45px rgba(0, 0, 0, 0.7);
+}
+
+canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+    touch-action: none;
+}
+
+#hud {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 14px;
+    pointer-events: none;
+    z-index: 10;
+}
+
+.hud-group {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    pointer-events: auto;
+}
+
+.pill {
+    background: rgba(13, 27, 42, 0.85);
+    border: 2px solid #e0a458;
+    color: #fdf0d5;
+    padding: 5px 12px;
+    border-radius: 18px;
+    font-weight: 800;
+    font-size: 0.82rem;
+    text-decoration: none;
+}
+
+.pill span {
+    color: #ffb703;
+}
+
+.ammo-pill {
+    border-color: #8ecae6;
+}
+
+.icon-btn {
+    background: rgba(13, 27, 42, 0.85);
+    border: 2px solid #e0a458;
+    color: #ffb703;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    font-size: 1.1rem;
+    font-weight: 900;
+    cursor: pointer;
+}
+
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(9, 17, 28, 0.78);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 20;
+    padding: 16px;
+}
+
+.overlay.hidden {
+    display: none;
+}
+
+.card {
+    background: linear-gradient(160deg, #1b263b, #0d1b2a);
+    border: 3px solid #e0a458;
+    border-radius: 16px;
+    padding: 24px 28px;
+    text-align: center;
+    max-width: 420px;
+    width: 100%;
+}
+
+.card h1 {
+    font-size: 1.75rem;
+    color: #ffb703;
+    margin-bottom: 8px;
+}
+
+.card p {
+    font-size: 0.9rem;
+    color: #d9e6f2;
+    margin-bottom: 18px;
+}
+
+.btn-row {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.cta-btn.hidden {
+    display: none;
+}
+
+@media (max-width: 640px) {
+    .menu-shell, #viking-app {
+        border-width: 0;
+        border-radius: 0;
+        max-height: none;
+    }
+
+    .pill {
+        font-size: 0.72rem;
+        padding: 4px 9px;
+    }
+}
